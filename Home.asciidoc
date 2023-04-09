@@ -1,0 +1,5 @@
+API para Disparos LuZap que Conecta seu WhatsApp a sua Gestão do WHMCS
+
+A API para disparos LuZap é uma solução que conecta seu WhatsApp à sua gestão do WHMCS, permitindo que você envie mensagens automáticas e personalizadas para seus clientes, além de acompanhar seus pedidos e faturas diretamente pelo WhatsApp.
+
+Esta documentação tem como objetivo explicar as principais funcionalidades da API, bem como apresentar exemplos de uso e instruções para sua implementação.
